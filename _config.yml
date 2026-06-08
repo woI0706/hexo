@@ -116,3 +116,5 @@ deploy:
   repo: https://github.com/woI0706/hexo.git
   branch: gh-pages
   message: Site updated {{ now('YYYY-MM-DD HH:mm:ss') }}
+  name: woI0706
+  email: woI0706@users.noreply.github.com
