@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>生活明朗，万物可爱</title>
+    <url>/hexo/posts/bright-life-log/</url>
+    <content><![CDATA[<p>“生活明朗，万物可爱”很适合做这个站点的第一句标语。它不急着证明什么，只是提醒自己继续观察、继续记录。</p>
+<p>博客也是这样：一部分是技术笔记，一部分是视觉偏好，还有一部分是当时的心情。它们混在一起，才像一个真实的个人空间。</p>
+<p>如果未来继续更新，希望这里始终保持明亮、清楚、轻一点。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+        <tag>生活</tag>
+        <tag>观察</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>GitHub Pages 部署笔记</title>
+    <url>/hexo/posts/github-pages-deploy-notes/</url>
+    <content><![CDATA[<p>GitHub Pages 的项目站地址通常是 <code>https://username.github.io/repo/</code>。这意味着 Hexo 的 <code>root</code> 不能保持默认 <code>/</code>，否则 CSS、脚本、图片都可能从错误路径加载。</p>
+<p>本站使用 <code>hexo-deployer-git</code> 把生成后的 <code>public</code> 内容推送到 <code>gh-pages</code> 分支。源代码留在 <code>main</code> 分支，生成物留在部署分支，两者职责清楚。</p>
+<p>如果页面部署后短时间 404，可以先等待 Pages 构建完成，再检查仓库 Settings 里的 Pages 来源是否指向 <code>gh-pages</code> 分支。</p>
+]]></content>
+      <categories>
+        <category>前端</category>
+      </categories>
+      <tags>
+        <tag>Deploy</tag>
+        <tag>Git</tag>
+        <tag>GitHub Pages</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>让导航栏拥有玻璃质感</title>
+    <url>/hexo/posts/glassmorphism-navigation/</url>
+    <content><![CDATA[<p>玻璃质感的核心不是把透明度调低，而是同时控制背景、边框、阴影和模糊。导航栏需要在图片背景和正文区域上都保持可读。</p>
+<p>本站的自定义样式使用 <code>backdrop-filter</code> 增强层次，同时保留主题原有的布局和交互。这样既能贴近 demo，又不会破坏主题升级时的结构。</p>
+<p>移动端上，导航会更紧凑，重点是避免按钮、标题和菜单互相挤压。</p>
+]]></content>
+      <categories>
+        <category>前端</category>
+      </categories>
+      <tags>
+        <tag>CSS</tag>
+        <tag>UI</tag>
+        <tag>Glassmorphism</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从零搭建安知鱼主题博客</title>
+    <url>/hexo/posts/hello-anzhiyu/</url>
+    <content><![CDATA[<p>这篇文章记录本站从空目录开始搭建的过程：初始化 Hexo、安装 AnZhiYu 主题、配置页面数据，再生成静态页面并部署到 GitHub Pages。</p>
+<p>AnZhiYu 的优势在于它已经提供了完整的首页、侧边栏、友情链接和关于页体验。真正需要认真处理的是配置拆分，把主题配置放在 <code>_config.anzhiyu.yml</code>，把站点配置放在根 <code>_config.yml</code>。</p>
+<p>最后一步是把 <code>url</code> 和 <code>root</code> 设置为 GitHub Pages 项目站路径，这样所有资源都会从 <code>/hexo/</code> 下正确加载。</p>
+]]></content>
+      <categories>
+        <category>前端</category>
+      </categories>
+      <tags>
+        <tag>GitHub Pages</tag>
+        <tag>Hexo</tag>
+        <tag>AnZhiYu</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>用卡片整理日常灵感</title>
+    <url>/hexo/posts/writing-with-cards/</url>
+    <content><![CDATA[<p>个人博客最重要的不是一次写出完整体系，而是让想法有一个稳定的入口。卡片式首页适合承载这种节奏：标题给方向，摘要给线索，标签负责归档。</p>
+<p>当文章数量慢慢变多，分类页和标签页就会成为第二层导航。它们不是装饰，而是把过去的自己重新带回眼前。</p>
+<p>所以这套站点会保留少量明确分类：前端、生活、灵感。范围小一点，写起来反而更自由。</p>
+]]></content>
+      <categories>
+        <category>灵感</category>
+      </categories>
+      <tags>
+        <tag>写作</tag>
+        <tag>卡片</tag>
+        <tag>记录</tag>
+      </tags>
+  </entry>
+</search>

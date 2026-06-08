@@ -1,0 +1,135 @@
+:root {
+  --woi-glass-bg: rgba(255, 255, 255, .72);
+  --woi-glass-border: rgba(255, 255, 255, .48);
+  --woi-ink: #172033;
+  --woi-coral: #f47466;
+  --woi-teal: #43a6c6;
+  --woi-gold: #f7b955;
+}
+
+[data-theme="dark"] {
+  --woi-glass-bg: rgba(22, 27, 39, .66);
+  --woi-glass-border: rgba(255, 255, 255, .12);
+  --woi-ink: #f4f7fb;
+}
+
+#page-header.full_page {
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+#page-header.full_page::before,
+#page-header.not-home-page::before {
+  background: linear-gradient(180deg, rgba(12, 18, 31, .18), rgba(12, 18, 31, .48));
+}
+
+#site-title,
+#site-subtitle,
+#site-name {
+  letter-spacing: 0;
+  text-shadow: 0 12px 34px rgba(0, 0, 0, .35);
+}
+
+#nav {
+  background: rgba(255, 255, 255, .18);
+  border-bottom: 1px solid rgba(255, 255, 255, .28);
+  backdrop-filter: blur(18px) saturate(1.25);
+}
+
+#nav.show,
+#nav.hide-menu {
+  background: var(--woi-glass-bg);
+  box-shadow: 0 12px 36px rgba(23, 32, 51, .12);
+}
+
+#nav a,
+#nav #site-name {
+  letter-spacing: 0;
+}
+
+#recent-posts > .recent-post-item,
+#aside-content .card-widget,
+#page,
+#post,
+.flink .flink-list-item,
+.author-content-item {
+  border: 1px solid var(--woi-glass-border);
+  background: var(--woi-glass-bg);
+  box-shadow: 0 18px 52px rgba(23, 32, 51, .10);
+  backdrop-filter: blur(18px) saturate(1.18);
+}
+
+#recent-posts > .recent-post-item:hover,
+#aside-content .card-widget:hover,
+.flink .flink-list-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 58px rgba(23, 32, 51, .16);
+}
+
+.home_top .categoryGroup a:nth-child(1),
+.card-info-social-icons .social-icon:nth-child(1) {
+  color: var(--woi-teal);
+}
+
+.home_top .categoryGroup a:nth-child(2) {
+  color: var(--woi-coral);
+}
+
+.home_top .categoryGroup a:nth-child(3) {
+  color: var(--woi-gold);
+}
+
+.banner-button,
+#rightside > div > button,
+#rightside > div > a {
+  border: 1px solid rgba(255, 255, 255, .28);
+  backdrop-filter: blur(14px);
+}
+
+#rightside {
+  right: max(12px, env(safe-area-inset-right)) !important;
+  opacity: 1 !important;
+}
+
+#rightside #rightside-config-hide,
+#rightside #rightside-config-hide.show {
+  height: auto !important;
+  opacity: 1 !important;
+  transform: translate(0, 0) !important;
+}
+
+.flink .flink-list-item {
+  overflow: hidden;
+}
+
+.flink .flink-item-desc,
+.recent-post-info .content {
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  #page-header.full_page {
+    min-height: 86vh;
+    background-attachment: scroll;
+  }
+
+  #site-title {
+    font-size: 2.35rem;
+  }
+
+  #site-subtitle {
+    font-size: 1rem;
+  }
+
+  #recent-posts > .recent-post-item,
+  #aside-content .card-widget,
+  #page,
+  #post {
+    border-radius: 8px;
+  }
+
+  #rightside {
+    right: max(10px, env(safe-area-inset-right)) !important;
+    bottom: 68px;
+  }
+}

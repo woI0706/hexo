@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>woI0706</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://woi0706.github.io/hexo/img/avatar.jpg</icon>
+  <id>https://woi0706.github.io/hexo/</id>
+  <link href="https://woi0706.github.io/hexo/" rel="alternate"/>
+  <link href="https://woi0706.github.io/hexo/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, woI0706</rights>
+  <subtitle>生活明朗，万物可爱</subtitle>
+  <title>安和鱼</title>
+  <updated>2026-06-08T02:40:00.000Z</updated>
+  <entry>
+    <author>
+      <name>woI0706</name>
+    </author>
+    <category term="生活" scheme="https://woi0706.github.io/hexo/categories/%E7%94%9F%E6%B4%BB/"/>
+    <category term="日常" scheme="https://woi0706.github.io/hexo/tags/%E6%97%A5%E5%B8%B8/"/>
+    <category term="生活" scheme="https://woi0706.github.io/hexo/tags/%E7%94%9F%E6%B4%BB/"/>
+    <category term="观察" scheme="https://woi0706.github.io/hexo/tags/%E8%A7%82%E5%AF%9F/"/>
+    <content>
+      <![CDATA[<p>“生活明朗，万物可爱”很适合做这个站点的第一句标语。它不急着证明什么，只是提醒自己继续观察、继续记录。</p><p>博客也是这样：一部分是技术笔记，一部分是视觉偏好，还有一部分是当时的心情。它们混在一起，才像一个真实的个人空间。</p><p>如果未来继续更新，希望这里始终保持明亮、清楚、轻一点。</p>]]>
+    </content>
+    <id>https://woi0706.github.io/hexo/posts/bright-life-log/</id>
+    <link href="https://woi0706.github.io/hexo/posts/bright-life-log/"/>
+    <published>2026-06-05T13:15:00.000Z</published>
+    <summary>把一句喜欢的话放在首页，也放进每一次更新里。</summary>
+    <title>生活明朗，万物可爱</title>
+    <updated>2026-06-08T02:40:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>woI0706</name>
+    </author>
+    <category term="前端" scheme="https://woi0706.github.io/hexo/categories/%E5%89%8D%E7%AB%AF/"/>
+    <category term="Deploy" scheme="https://woi0706.github.io/hexo/tags/Deploy/"/>
+    <category term="Git" scheme="https://woi0706.github.io/hexo/tags/Git/"/>
+    <category term="GitHub Pages" scheme="https://woi0706.github.io/hexo/tags/GitHub-Pages/"/>
+    <content>
+      <![CDATA[<p>GitHub Pages 的项目站地址通常是 <code>https://username.github.io/repo/</code>。这意味着 Hexo 的 <code>root</code> 不能保持默认 <code>/</code>，否则 CSS、脚本、图片都可能从错误路径加载。</p><p>本站使用 <code>hexo-deployer-git</code> 把生成后的 <code>public</code> 内容推送到 <code>gh-pages</code> 分支。源代码留在 <code>main</code> 分支，生成物留在部署分支，两者职责清楚。</p><p>如果页面部署后短时间 404，可以先等待 Pages 构建完成，再检查仓库 Settings 里的 Pages 来源是否指向 <code>gh-pages</code> 分支。</p>]]>
+    </content>
+    <id>https://woi0706.github.io/hexo/posts/github-pages-deploy-notes/</id>
+    <link href="https://woi0706.github.io/hexo/posts/github-pages-deploy-notes/"/>
+    <published>2026-06-04T08:45:00.000Z</published>
+    <summary>项目站部署时，root 路径和 gh-pages 分支是最容易遗漏的两件事。</summary>
+    <title>GitHub Pages 部署笔记</title>
+    <updated>2026-06-08T02:40:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>woI0706</name>
+    </author>
+    <category term="灵感" scheme="https://woi0706.github.io/hexo/categories/%E7%81%B5%E6%84%9F/"/>
+    <category term="写作" scheme="https://woi0706.github.io/hexo/tags/%E5%86%99%E4%BD%9C/"/>
+    <category term="卡片" scheme="https://woi0706.github.io/hexo/tags/%E5%8D%A1%E7%89%87/"/>
+    <category term="记录" scheme="https://woi0706.github.io/hexo/tags/%E8%AE%B0%E5%BD%95/"/>
+    <content>
+      <![CDATA[<p>个人博客最重要的不是一次写出完整体系，而是让想法有一个稳定的入口。卡片式首页适合承载这种节奏：标题给方向，摘要给线索，标签负责归档。</p><p>当文章数量慢慢变多，分类页和标签页就会成为第二层导航。它们不是装饰，而是把过去的自己重新带回眼前。</p><p>所以这套站点会保留少量明确分类：前端、生活、灵感。范围小一点，写起来反而更自由。</p>]]>
+    </content>
+    <id>https://woi0706.github.io/hexo/posts/writing-with-cards/</id>
+    <link href="https://woi0706.github.io/hexo/posts/writing-with-cards/"/>
+    <published>2026-06-03T10:30:00.000Z</published>
+    <summary>把零散的观察写成短文章，让灵感有地方停靠。</summary>
+    <title>用卡片整理日常灵感</title>
+    <updated>2026-06-08T02:40:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>woI0706</name>
+    </author>
+    <category term="前端" scheme="https://woi0706.github.io/hexo/categories/%E5%89%8D%E7%AB%AF/"/>
+    <category term="CSS" scheme="https://woi0706.github.io/hexo/tags/CSS/"/>
+    <category term="UI" scheme="https://woi0706.github.io/hexo/tags/UI/"/>
+    <category term="Glassmorphism" scheme="https://woi0706.github.io/hexo/tags/Glassmorphism/"/>
+    <content>
+      <![CDATA[<p>玻璃质感的核心不是把透明度调低，而是同时控制背景、边框、阴影和模糊。导航栏需要在图片背景和正文区域上都保持可读。</p><p>本站的自定义样式使用 <code>backdrop-filter</code> 增强层次，同时保留主题原有的布局和交互。这样既能贴近 demo，又不会破坏主题升级时的结构。</p><p>移动端上，导航会更紧凑，重点是避免按钮、标题和菜单互相挤压。</p>]]>
+    </content>
+    <id>https://woi0706.github.io/hexo/posts/glassmorphism-navigation/</id>
+    <link href="https://woi0706.github.io/hexo/posts/glassmorphism-navigation/"/>
+    <published>2026-06-02T12:10:00.000Z</published>
+    <summary>通过透明背景、模糊和细边框，让顶部导航更接近 AnZhiYu demo 的轻盈气质。</summary>
+    <title>让导航栏拥有玻璃质感</title>
+    <updated>2026-06-08T02:40:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>woI0706</name>
+    </author>
+    <category term="前端" scheme="https://woi0706.github.io/hexo/categories/%E5%89%8D%E7%AB%AF/"/>
+    <category term="GitHub Pages" scheme="https://woi0706.github.io/hexo/tags/GitHub-Pages/"/>
+    <category term="Hexo" scheme="https://woi0706.github.io/hexo/tags/Hexo/"/>
+    <category term="AnZhiYu" scheme="https://woi0706.github.io/hexo/tags/AnZhiYu/"/>
+    <content>
+      <![CDATA[<p>这篇文章记录本站从空目录开始搭建的过程：初始化 Hexo、安装 AnZhiYu 主题、配置页面数据，再生成静态页面并部署到 GitHub Pages。</p><p>AnZhiYu 的优势在于它已经提供了完整的首页、侧边栏、友情链接和关于页体验。真正需要认真处理的是配置拆分，把主题配置放在 <code>_config.anzhiyu.yml</code>，把站点配置放在根 <code>_config.yml</code>。</p><p>最后一步是把 <code>url</code> 和 <code>root</code> 设置为 GitHub Pages 项目站路径，这样所有资源都会从 <code>/hexo/</code> 下正确加载。</p>]]>
+    </content>
+    <id>https://woi0706.github.io/hexo/posts/hello-anzhiyu/</id>
+    <link href="https://woi0706.github.io/hexo/posts/hello-anzhiyu/"/>
+    <published>2026-06-01T01:20:00.000Z</published>
+    <summary>用 Hexo、AnZhiYu 和 GitHub Pages 搭起一个明亮的个人站点。</summary>
+    <title>从零搭建安知鱼主题博客</title>
+    <updated>2026-06-08T02:40:00.000Z</updated>
+  </entry>
+</feed>
