@@ -1,0 +1,13 @@
+- creativity_list:
+    - name: Hexo
+      color: "#0e83cd"
+      icon: https://d33wubrfki0l68.cloudfront.net/4b6b96e4c08534d83479ffedd0fe0f8d587a69f7/3f9a9/logo.svg
+    - name: AnZhiYu
+      color: "#425aef"
+      icon: https://bu.dusays.com/2023/04/27/64496e511b09c.jpg
+    - name: GitHub
+      color: "#24292f"
+      icon: https://github.githubassets.com/favicons/favicon.svg
+    - name: Frontend
+      color: "#f7b955"
+      icon: https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg

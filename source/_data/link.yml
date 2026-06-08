@@ -1,0 +1,42 @@
+- class_name: 推荐站点
+  class_desc: 与主题、博客、开源和创作有关的好去处。
+  flink_style: anzhiyu
+  hundredSuffix: ""
+  link_list:
+    - name: 安知鱼
+      link: https://blog.anheyu.com/
+      avatar: https://bu.dusays.com/2023/04/27/64496e511b09c.jpg
+      descr: 生活明朗，万物可爱。
+      tag: Demo
+      color: vip
+      recommend: true
+    - name: AnZhiYu Docs
+      link: https://docs.anheyu.com/
+      avatar: https://bu.dusays.com/2023/04/27/64496e511b09c.jpg
+      descr: Hexo Anzhiyu 主题文档。
+      tag: Docs
+      color: speed
+    - name: Hexo
+      link: https://hexo.io/
+      avatar: https://d33wubrfki0l68.cloudfront.net/4b6b96e4c08534d83479ffedd0fe0f8d587a69f7/3f9a9/logo.svg
+      descr: 快速、简洁且高效的博客框架。
+      tag: Blog
+      color: "#0e83cd"
+    - name: GitHub
+      link: https://github.com/
+      avatar: https://github.githubassets.com/favicons/favicon.svg
+      descr: 面向开源与协作的平台。
+      tag: Code
+      color: "#24292f"
+- class_name: 灵感来源
+  class_desc: 放一些值得经常回看的设计与开发资源。
+  flink_style: flexcard
+  link_list:
+    - name: MDN Web Docs
+      link: https://developer.mozilla.org/
+      avatar: https://developer.mozilla.org/favicon-48x48.cbbd161b.png
+      descr: Web 技术知识库。
+    - name: Vite
+      link: https://vite.dev/
+      avatar: https://vite.dev/logo.svg
+      descr: 下一代前端工具链。
